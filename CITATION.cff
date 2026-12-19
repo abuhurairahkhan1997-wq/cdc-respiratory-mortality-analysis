@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the CDC/NCHS dataset separately (see docs/data_provenance.md)."
+title: "Respiratory mortality in the United States, 2020-2023: a reproducible analysis of CDC provisional death counts for COVID-19, pneumonia and influenza"
+type: software
+version: 1.0.0
+authors:
+  - family-names: "Rahman"
+    given-names: "Pathan Abu Hurairah"
+abstract: "Python workflow that checks, cleans and analyses the CDC/NCHS dataset 'Provisional COVID-19 Deaths by Sex and Age' (9bhg-hcku), with sensitivity analyses, tests and figures."
+keywords:
+  - epidemiology
+  - public health
+  - mortality
+  - COVID-19
+  - influenza
+  - pneumonia
+  - reproducible research
+  - Python
+license: MIT
+references:
+  - type: data
+    title: "Provisional COVID-19 Deaths by Sex and Age"
+    authors:
+      - name: "National Center for Health Statistics, Centers for Disease Control and Prevention"
+    url: "https://data.cdc.gov/d/9bhg-hcku"

@@ -1,0 +1,5 @@
+# Keep the CDC snapshot byte-for-byte so that its SHA-256 check passes on every system
+data/raw/*.csv binary
+# Committed results stay exactly as generated
+results/** -text
+*.png binary

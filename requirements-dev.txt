@@ -1,0 +1,4 @@
+# Development and testing tools (tested: pytest 9.2.0, ruff 0.17.8, Pillow from matplotlib).
+-r requirements.txt
+pytest>=8,<10
+ruff>=0.6

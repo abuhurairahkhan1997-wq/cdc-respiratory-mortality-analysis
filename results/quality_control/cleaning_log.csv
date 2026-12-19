@@ -1,0 +1,11 @@
+Issue found,Column,Rows,Action taken,Justification,Effect
+Death counts stored as text,6 count columns,22422,Removed commas; converted to whole numbers,Commas stop Python reading them as numbers,Counts can be added and compared
+Dates stored as text,3 date columns,137700,Converted using the month/day/year format,A fixed format cannot swap day and month,Months sort in the right order
+Year and Month loaded as decimals,"year, month",137700,Converted to whole numbers that allow blanks,2020.0 is not a sensible year; blanks in total rows are correct,Clear labels
+Counts of 1 to 9 hidden by CDC,6 count columns,97896,KEPT as missing; added has_suppressed_count,"The true value is 1 to 9, so zero would be wrong and a guess would be invented",Small places and young ages have less coverage
+"Incomplete periods (Sept 2023, year 2023)",end_date,5508,KEPT; added is_partial_period,The counts are real but not comparable with full periods,Left out of trends and rankings
+Very high months,covid_deaths,183,KEPT,Same months in many places at once: real pandemic waves,Peaks stay visible
+Totals stored beside their parts,"group, state, sex, age_group",137700,KEPT; one level chosen for each question,"Totals are valid, but adding them to their parts double-counts",No double-counting
+Long column names,all columns,137700,"Renamed, for example covid_deaths",Shorter names make the code easier to read,None on the values
+"Duplicates, impossible values, untidy labels",all columns,0,None needed,"Checks 2, 4 and 5 came back clean",None
+No measure of relative burden,covid_share_pct,137700,Added COVID-19 deaths / total deaths x 100,Raw counts mostly reflect population size,Places of different size can be compared

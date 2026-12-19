@@ -1,0 +1,13 @@
+check,expected,observed,difference
+No rows lost,true,true,0
+Same number of missing counts,true,true,0
+Counts match the original text when commas are put back,true,true,0
+All shares lie between 0% and 100%,true,true,0
+covid_deaths: 36 months added up,1095090,1095090,0
+covid_deaths: Male + Female,1095090,1095090,0
+covid_deaths: 11 age bands added up,1095090,1095090,0
+covid_deaths: 50 states + DC + New York City,1095090,1095090,0
+total_deaths: 36 months added up,10150748,10150748,0
+total_deaths: Male + Female,10150748,10150748,0
+total_deaths: 11 age bands added up,10150748,10150748,0
+total_deaths: 50 states + DC + New York City,10150748,10150748,0

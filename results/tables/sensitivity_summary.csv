@@ -1,0 +1,7 @@
+check,primary,alternative,conclusion_unchanged
+"Yearly vs monthly rows, 2020-2022",10.79%,10.79%,True
+Pooled vs mean of monthly shares (ranking),pooled ranking,Spearman 0.95; top-10 overlap 8/10,True
+Highest and lowest place in every year,"New York City 1st, Vermont last (pooled)","New York City ranked 1, 16, 3; Vermont ranked 53, 53, 51 of 53",False
+Correlation: all months vs from April 2020,Spearman -0.24,Spearman -0.10,True
+Correlation: levels vs month-on-month changes,Spearman -0.24,Spearman +0.37,False
+"Peak age band for COVID-19 share, by year",same band each year?,"2020: 75-84 years, 2021: 45-54 years, 2022: 75-84 years",False

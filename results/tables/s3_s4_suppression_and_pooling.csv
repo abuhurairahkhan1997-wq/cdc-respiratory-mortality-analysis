@@ -1,0 +1,54 @@
+state,pooled_share_pct,mean_of_monthly_pct,rank_pooled,rank_mean_monthly
+New York City,18.0229,11.8896,1,2
+New Jersey,13.1938,10.3730,2,11
+Texas,13.0994,11.9621,3,1
+Arizona,12.4822,10.8792,4,7
+Oklahoma,12.4180,11.2467,5,4
+Mississippi,12.2491,11.3884,6,3
+Nevada,12.2065,11.0655,7,5
+New Mexico,12.1854,11.0469,8,6
+North Dakota,12.1121,10.5161,9,9
+South Dakota,11.6245,10.2970,10,13
+New York,11.5377,10.4990,11,10
+Rhode Island,11.2004,10.3215,12,12
+Connecticut,11.1558,9.2798,13,31
+Ohio,11.0794,9.7690,14,20
+Indiana,11.0256,9.9802,15,17
+Kentucky,11.0070,10.1143,16,16
+Pennsylvania,10.9849,9.7546,17,22
+Georgia,10.9619,10.1456,18,15
+Alabama,10.7663,10.1954,19,14
+California,10.7459,9.8224,20,19
+South Carolina,10.7146,9.7630,21,21
+Tennessee,10.6002,9.5549,22,26
+Arkansas,10.5091,9.5593,23,25
+Wyoming,10.4875,10.7010,24,8
+Kansas,10.4787,9.4986,25,27
+Montana,10.4330,9.9110,26,18
+Idaho,10.4215,9.3296,27,29
+Michigan,10.3952,9.6176,28,23
+Florida,10.3411,9.4189,29,28
+Louisiana,10.2473,9.6157,30,24
+Massachusetts,10.2152,8.8597,31,41
+Iowa,10.1862,9.1643,32,33
+Colorado,10.1762,9.3102,33,30
+Illinois,10.0858,9.0912,34,34
+District of Columbia,10.0644,9.1801,35,32
+Maryland,9.9276,9.0368,36,35
+Missouri,9.8932,9.0270,37,36
+West Virginia,9.6508,8.9282,38,40
+Delaware,9.5850,8.9724,39,39
+Nebraska,9.5281,8.7858,40,42
+North Carolina,9.4605,8.9884,41,37
+Minnesota,9.2888,8.5373,42,43
+Wisconsin,8.8660,8.1446,43,45
+Virginia,8.8433,8.2574,44,44
+Alaska,8.5553,8.9793,45,38
+Utah,8.2647,7.9035,46,46
+Washington,6.9807,6.8913,47,47
+New Hampshire,6.8425,6.5210,48,48
+Oregon,6.6258,6.2306,49,49
+Maine,5.9049,5.6337,50,50
+Puerto Rico,5.5883,5.3490,51,51
+Hawaii,4.5685,4.6781,52,53
+Vermont,4.3311,4.8177,53,52
