@@ -34,11 +34,11 @@ used as findings.
 | Linux, Python 3.12, pandas 2.3.3, numpy 2.5.5, matplotlib 3.11.2, seaborn 0.13.2 | passed | 32 passed | - |
 | Linux, Python 3.11, pandas 2.2.3, numpy 1.26.4, matplotlib 3.8.4, seaborn 0.13.2 | passed | 32 passed | - |
 | Windows 11, Python 3.11.9, pandas 2.3.0 (author's PC, earlier single-script version) | passed | not run | - |
-| GitHub Actions (Ubuntu and Windows, Python 3.11-3.13) | configured in `.github/workflows/tests.yml`; not yet run | | |
+| GitHub Actions (Ubuntu and Windows, Python 3.11-3.13), [commit `c7c5fbc`](https://github.com/abuhurairahkhan1997-wq/cdc-respiratory-mortality-analysis/actions/runs/50548925759), 19 December 2026 | passed | passed | passed |
 | macOS | not tested | | |
 
 Numerical tables agree across these environments. Image files are not expected to be byte-identical
-across Matplotlib versions, so figures are compared through their data tables, not their pixels.
+across Matplotlib versions or systems with different fonts, so figures are compared through their data tables, not their pixels.
 
 ## Line endings
 

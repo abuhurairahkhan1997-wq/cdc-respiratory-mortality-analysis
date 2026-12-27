@@ -17,6 +17,7 @@ keywords:
   - reproducible research
   - Python
 license: MIT
+repository-code: "https://github.com/abuhurairahkhan1997-wq/cdc-respiratory-mortality-analysis"
 references:
   - type: data
     title: "Provisional COVID-19 Deaths by Sex and Age"

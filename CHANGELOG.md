@@ -1,5 +1,11 @@
 # Changelog
 
+## Documentation update - 27 December 2026
+
+- Added the repository address to the installation steps and `CITATION.cff`.
+- Recorded the first successful GitHub Actions run (commit `c7c5fbc`).
+- Added `docs/validation_report.md`. Code, data, figures, tables and the scientific report are unchanged.
+
 ## 1.0.0 - initial public release
 
 - Modular package in `src/` with one entry point, `python healthcare_analysis.py`.
